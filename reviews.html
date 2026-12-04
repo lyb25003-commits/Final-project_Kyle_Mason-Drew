@@ -1,14 +1,21 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GameHub | Game Reviews</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="styles/styles.css">
 </head>
-<body>
+<body class="reviews-page">
     <header>
         <img src="images/logo.jpg" alt="GameHub Logo">
+
+        <div class="gaming-widget">
+            <span>Game of the Day</span>
+            <strong>Minecraft</strong>
+        </div>
+
         <nav>
             <a href="index.html">Home</a>
             <a href="reviews.html">Game Reviews</a>
@@ -16,49 +23,74 @@
         </nav>
     </header>
 
-    <main>
-        <h1>Game Reviews</h1>
+    <main class="reviews">
 
-        <p>Looking for a new game to play? GameHub reviews can help
-        you decide what game might be right for you. We look at
-        different parts of each game, including gameplay, graphics,
-        features, and overall experience.</p>
+        <div class="review-content">
+            <h1>Game Reviews</h1>
 
-        <p>Our reviews are designed to give visitors useful
-        information without making things confusing. Visitors can
-        explore different categories and learn more about what
-        each game offers.</p>
+            <div class="review-intro">
+                <h2>Discover Your Next Favorite Game</h2>
 
-        <section class="action">
-            <h2>Action Games</h2>
-            <img src="images/action.png" alt="Action video game">
-            <p>Action games offer fast-paced gameplay, exciting
-            challenges, and opportunities to improve your skills.</p>
-        </section>
+                <p>Looking for a new game to play? GameHub reviews can help
+                you decide what game might be right for you. We look at
+                different parts of each game, including gameplay, graphics,
+                features, and overall experience.</p>
 
-        <section class="adventure">
-            <h2>Adventure Games</h2>
-            <img src="images/adventure.png" alt="Adventure game landscape">
-            <p>Adventure games allow players to explore new worlds,
-            discover interesting stories, and complete exciting
-            quests.</p>
-        </section>
+                <p>Our reviews are designed to give visitors useful
+                information without making things confusing. Visitors can
+                explore different categories and learn more about what
+                each game offers.</p>
+            </div>
 
-        <section class="sports">
-            <h2>Sports Games</h2>
-            <img src="images/sports.png" alt="Sports video game">
-            <p>Sports games allow players to experience their
-            favorite sports, build teams, and compete against
-            friends.</p>
-        </section>
+            <section class="action" id="action">
+                <h2>Action Games</h2>
+                <img src="images/action.png" alt="Action video game">
+                <p>Action games offer fast-paced gameplay, exciting
+                challenges, and opportunities to improve your skills.</p>
+            </section>
 
-        <section class="multiplayer">
-            <h2>Multiplayer Games</h2>
-            <img src="images/multiplayer.png" alt="Multiplayer video game">
-            <p>Multiplayer games allow players to compete or work
-            together with friends and other players around the
-            world.</p>
-        </section>
+            <section class="adventure" id="adventure">
+                <h2>Adventure Games</h2>
+                <img src="images/adventure.png" alt="Adventure game landscape">
+                <p>Adventure games allow players to explore new worlds,
+                discover interesting stories, and complete exciting
+                quests.</p>
+            </section>
+
+            <section class="sports" id="sports">
+                <h2>Sports Games</h2>
+                <img src="images/sports.png" alt="Sports video game">
+                <p>Sports games allow players to experience their
+                favorite sports, build teams, and compete against
+                friends.</p>
+            </section>
+
+            <section class="multiplayer" id="multiplayer">
+                <h2>Multiplayer Games</h2>
+                <img src="images/multiplayer.png" alt="Multiplayer video game">
+                <p>Multiplayer games allow players to compete or work
+                together with friends and other players around the
+                world.</p>
+            </section>
+        </div>
+
+        <aside class="review-sidebar">
+            <h2>Game Categories</h2>
+
+            <ul>
+                <li><a href="#action">Action Games</a></li>
+                <li><a href="#adventure">Adventure Games</a></li>
+                <li><a href="#sports">Sports Games</a></li>
+                <li><a href="#multiplayer">Multiplayer Games</a></li>
+            </ul>
+
+            <div class="sidebar-tip">
+                <h2>Gaming Tip</h2>
+                <p>Explore different game genres to find your next
+                favorite game!</p>
+                <a href="tips.html">More Gaming Tips</a>
+            </div>
+        </aside>
 
     </main>
 
