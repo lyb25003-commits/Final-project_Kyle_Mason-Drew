@@ -390,3 +390,212 @@ footer p {
         padding: 0.75rem 1.5rem;
     }
 }
+
+/* START OF TIPS PAGE CSS */
+
+/* Tips Page Header */
+.tips-page header {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 1rem;
+}
+
+.tips-page header nav {
+    grid-column: 1 / -1;
+    border-top: 2px solid var(--accent-2);
+    padding: 1rem 0;
+}
+
+/* Main Page Layout */
+.tips-layout {
+    width: 88%;
+    margin: 2rem auto;
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 2rem;
+    align-items: start;
+}
+
+.tips-content {
+    min-width: 0;
+}
+
+/* Page Heading */
+.tips-content h1 {
+    margin: 0 0 1.5rem;
+    font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.tips-content h1::after {
+    content: "";
+    display: block;
+    width: 90px;
+    height: 5px;
+    background: var(--accent-2);
+    border-radius: 3px;
+    margin-top: 0.5rem;
+}
+
+/* Introduction */
+.tips-intro {
+    background: white;
+    padding: 1.75rem;
+    border-radius: 10px;
+    border-left: 6px solid var(--accent-1);
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+    margin-bottom: 2rem;
+}
+
+.tips-intro p {
+    font-family: "Open Sans", sans-serif;
+    font-weight: 400;
+    font-size: 1rem;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* Gaming Tips Cards */
+.tips-content section {
+    background: white;
+    border: 3px solid var(--secondary);
+    border-radius: 10px;
+    margin: 1.5rem 0;
+    overflow: hidden;
+}
+
+.tips-content section h2 {
+    background: var(--secondary);
+    color: white;
+    margin: 0;
+    padding: 1rem;
+}
+
+.tips-content section:hover {
+    border-color: var(--accent-2);
+}
+
+.tips-content section p {
+    padding: 1.25rem;
+    margin: 0;
+    font-family: "Open Sans", sans-serif;
+    font-weight: 400;
+}
+
+/* Tip Numbers */
+.tip-number {
+    display: inline-block;
+    color: var(--accent-2);
+    font-size: 1.5rem;
+    font-weight: bold;
+    padding: 1rem 1.25rem 0;
+}
+
+/* Gaming Images */
+.tips-images {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin: 2rem 0;
+}
+
+.tips-images img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 3px solid var(--secondary);
+}
+
+/* Additional Information */
+.tips-extra {
+    background: var(--accent-1);
+    color: white;
+    padding: 1.75rem;
+    border-radius: 10px;
+    margin-top: 2rem;
+}
+
+.tips-extra h2 {
+    color: white;
+    margin-top: 0;
+}
+
+.tips-extra p {
+    font-family: "Open Sans", sans-serif;
+    margin-bottom: 1rem;
+}
+
+/* Tips Sidebar */
+.tips-sidebar {
+    background: #E7EFF3;
+    padding: 1.25rem;
+    border-radius: 10px;
+    border-top: 6px solid var(--accent-2);
+}
+
+.tips-sidebar h2 {
+    margin-top: 0;
+    font-size: 1.3rem;
+}
+
+.tips-sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.tips-sidebar li {
+    margin-bottom: 0.75rem;
+}
+
+.tips-sidebar li a {
+    display: block;
+    background: white;
+    color: var(--primary);
+    padding: 0.75rem;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.tips-sidebar li a:hover,
+.tips-sidebar li a:focus {
+    background: var(--secondary);
+    color: white;
+}
+
+/* Tips Sidebar Extra */
+.tips-sidebar-extra {
+    background: var(--accent-2);
+    padding: 1rem;
+    border-radius: 8px;
+    margin-top: 2rem;
+}
+
+/* Tips Responsive Design */
+@media (max-width: 800px) {
+    .tips-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .tips-images img {
+        height: 220px;
+    }
+}
+
+@media (max-width: 600px) {
+    .tips-page header {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .tips-page header nav {
+        width: 100%;
+    }
+
+
+    .tips-layout {
+        width: 92%;
+    }
+}
